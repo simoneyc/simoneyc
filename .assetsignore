@@ -1,0 +1,10 @@
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+CNAME
+README.md
+gif/profile_gif.gif
+jpg/*.gif
+jpg/me.jpg
