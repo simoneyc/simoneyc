@@ -712,3 +712,50 @@
     .web-project-card:hover,
     .web-project-actions a:hover { transform: none; }
 }
+
+/* Driving license practice card */
+.driving-project {
+    --web-accent: #1fa874;
+    --web-accent-soft: rgba(31, 168, 116, 0.12);
+    --web-accent-border: rgba(31, 168, 116, 0.35);
+    --web-button-text: #ffffff;
+}
+
+.driving-cover {
+    background:
+        radial-gradient(circle at 25% 28%, rgba(78, 230, 168, 0.22), transparent 28%),
+        radial-gradient(circle at 80% 75%, rgba(255, 191, 71, 0.18), transparent 30%),
+        linear-gradient(145deg, #0f2a22, #06140f);
+}
+
+.driving-symbol .fa-car-side { font-size: 2.6rem; color: #4ee6a8; }
+
+.driving-symbol > span {
+    position: absolute;
+    top: 8px;
+    right: -12px;
+    padding: 4px 7px;
+    border: 1px solid rgba(255, 191, 71, 0.4);
+    border-radius: 7px;
+    color: #ffe2a8;
+    background: rgba(6, 20, 15, 0.86);
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+/* Odd card count: the last card spans the full row and lays out side by side on wide screens */
+@media (min-width: 901px) {
+    .web-projects-grid > .web-project-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        flex-direction: row;
+    }
+    .web-projects-grid > .web-project-card:last-child:nth-child(odd) .web-project-cover {
+        flex: 0 0 44%;
+        border-right: 1px solid var(--border);
+        border-bottom: 0;
+    }
+    .web-projects-grid > .web-project-card:last-child:nth-child(odd) .web-project-content {
+        flex: 1;
+        align-self: center;
+    }
+}
